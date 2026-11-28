@@ -1,5 +1,6 @@
 node_modules/
 dist/
+dist-community-demo/
 .env.local
 .env
 .el-ai-memory-state.json

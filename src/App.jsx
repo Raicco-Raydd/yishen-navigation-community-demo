@@ -58,6 +58,10 @@ const DiscoverPage = lazyWithRetry(
   () => import("./pages/DiscoverPage.jsx"),
   { exportName: "DiscoverPage", sourcePath: "src/pages/DiscoverPage.jsx" },
 );
+const CommunityDemoPage = lazyWithRetry(
+  () => import("./pages/CommunityDemoPage.jsx"),
+  { exportName: "CommunityDemoPage", sourcePath: "src/pages/CommunityDemoPage.jsx" },
+);
 const WorkMapPage = lazyWithRetry(
   () => import("./pages/WorkMapPage.jsx"),
   { exportName: "WorkMapPage", sourcePath: "src/pages/WorkMapPage.jsx" },
@@ -111,6 +115,7 @@ function AnimatedRoutes() {
             <Route path="/website/:id" element={<WebsiteDetailPage />} />
             <Route path="/work/:id/map" element={<WorkMapPage />} />
             <Route path="/discover" element={<DiscoverPage />} />
+            <Route path="/community" element={<CommunityDemoPage />} />
             <Route
               path="/website/:id/edit"
               element={
